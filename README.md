@@ -1,6 +1,6 @@
 # Thinking Ahead: The Effect of Future Imagery on Delay Discounting
 
-**Programming for Psychologists — Final Project**  
+Programming for Psychologists — Final Project  
 Destiny Donaldson | December 2026
 
 This project uses a PsychoPy behavioral experiment to investigate whether imagining a pleasant future activity influences decisions between smaller immediate monetary rewards and larger delayed rewards. Participants complete a practice block and make hypothetical monetary choices after either a present-focused or a future-focused imagery cue. The experiment saves anonymous trial-level data, and a separate Python script cleans the data, summarizes the proportion of delayed choices, and makes reproducible figures.
@@ -196,7 +196,7 @@ Figure 3 (simulated). This secondary visualization displays reaction times for r
 
 ## 9. References
 
-Peters, J., & Büchel, C. (2010). Episodic future thinking reduces reward delay discounting through an enhancement of prefrontal-mediotemporal interactions. *Neuron, 66*(1), 138–148. https://doi.org/10.1016/j.neuron.2010.03.026
+Peters, J., & Buchel, C. (2010). Episodic future thinking reduces reward delay discounting through an enhancement of prefrontal-mediotemporal interactions. *Neuron, 66*(1), 138–148. https://doi.org/10.1016/j.neuron.2010.03.026
 
 Ye, J.-Y., Ding, Q.-Y., Cui, J.-F., Liu, Z., Jia, L.-X., Qin, X.-J., Xu, H., & Wang, Y. (2022). A meta-analysis of the effects of episodic future thinking on delay discounting. *Quarterly Journal of Experimental Psychology, 75*(10), 1876–1891. https://doi.org/10.1177/17470218211066282
 
