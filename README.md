@@ -13,13 +13,13 @@ Delay discounting describes how a reward becomes less subjectively valuable as t
 
 Participants will choose the larger delayed monetary reward on a higher percentage of valid trials in the future-imagery condition than in the present-imagery condition. A higher percentage of delayed choices for matched financial offers is operationalized here as less immediate-reward preference (lower behavioral delay discounting); this experiment does not estimate a formal discount-rate parameter.
 
-**Independent variable:** imagery condition (future vs. present), manipulated within participants.  
-**Primary dependent variable:** percentage of valid experimental responses in which the delayed reward is selected.  
-**Secondary measure:** reaction time in seconds, measured from the appearance of the monetary offers until the first response.
+Independent variable: imagery condition (future vs. present), manipulated within participants.  
+Primary dependent variable: percentage of valid experimental responses in which the delayed reward is selected.  
+Secondary measure: reaction time in seconds, measured from the appearance of the monetary offers until the first response.
 
 ## 3. Task design
 
-Each participant completes **4 practice trials** followed by **48 experimental trials** in one randomized experimental block (24 per condition). The conditions CSV includes four practice offers and 24 matched monetary offers presented once under each experimental condition. The larger experimental reward is always $50, while smaller immediate rewards are $10, $20, $30, $35, $40, or $45. Delays are 7, 14, 30, and 60 days.
+Each participant completes 4 practice trials followed by 48 experimental trials in one randomized experimental block (24 per condition). The conditions CSV includes four practice offers and 24 matched monetary offers presented once under each experimental condition. The larger experimental reward is always $50, while smaller immediate rewards are $10, $20, $30, $35, $40, or $45. Delays are 7, 14, 30, and 60 days.
 
 | Condition | Prompt example | Choice |
 |---|---|---|
@@ -45,7 +45,7 @@ Both prompts are positively framed and ask participants to imagine a personal ev
 ```
 
 - Practice asks for a specified TODAY or LATER choice, with correct/incorrect feedback about following the instruction. Experimental preferences have no objectively correct answer; the feedback confirms that a choice was recorded or missed.
-- **Left arrow / Right arrow:** select the corresponding displayed offer. **Space:** continue through instructions and the end screen. **Escape:** quit and preserve all completed rows.
+- Left arrow / Right arrow: select the corresponding displayed offer. Space: continue through instructions and the end screen. Escape: quit and preserve all completed rows.
 - The CSV is loaded from `experiment/conditions.csv`. Experimental trial order is shuffled per session with a reproducible seed generated from the anonymous code and session. The immediate option appears on the left on 12 trials and right on 12 trials per condition. The same offer appears on opposite sides across conditions, controlling for lateral response preference.
 - The participant dialog collects an anonymous code (e.g., P001) and session number (e.g., 1). It does not request names, age, email, or payment information. The experiment saves each completed trial immediately to `data/` and never overwrites an existing session.
 - A response missing the 4-second deadline is a miss, not an immediate or delayed choice. A partial session may contribute valid data to descriptive summaries; the paired group figures require at least one valid response in both conditions.
@@ -57,12 +57,12 @@ Generic imagery is less individualized than personalized event cues used in publ
 
 ## 4. Installation
 
-**Target environment:** PsychoPy 2026.2.4 (Standalone recommended), Python 3.11. The analysis was developed with Python 3 and uses pandas, NumPy, and Matplotlib. No external images or special monitor profile are needed.
+Target environment: PsychoPy 2026.2.4 (Standalone recommended), Python 3.11. The analysis was developed with Python 3 and uses pandas, NumPy, and Matplotlib. No external images or special monitor profile are needed.
 
 ### Recommended: PsychoPy Standalone
 
 1. Download the matching Standalone release from <https://github.com/psychopy/psychopy/releases/tag/2026.2.4> or see <https://psychopy.org/download>.
-2. Install and open PsychoPy. Switch to **Coder** view.
+2. Install and open PsychoPy. Switch to Coder view.
 3. Download or clone this repository, keeping all folders together.
 
 ### Optional: Python environment
@@ -87,7 +87,7 @@ PsychoPy has platform-dependent graphics and GUI dependencies; if a pip installa
 
 ## 5. Run the experiment
 
-In PsychoPy Coder, open `experiment/delay_discounting.py` and click **Run**. Alternatively, in a configured Python environment, run:
+In PsychoPy Coder, open `experiment/delay_discounting.py` and click Run. Alternatively, in a configured Python environment, run:
 
 ```bash
 python experiment/delay_discounting.py
@@ -162,7 +162,7 @@ These commands write artificial fixtures to `demo_data/` and figures/tables to `
 
 <!-- REAL_RESULTS_START -->
 
-**Observed classroom data:** 2 anonymous participant(s) with valid responses in both conditions. These are descriptive results; no statistical significance is claimed.
+Observed classroom data: 2 anonymous participant(s) with valid responses in both conditions. These are descriptive results; no statistical significance is claimed.
 
 ![Delayed choices by condition](results/figures/main_effect.png)
 
@@ -178,21 +178,21 @@ Mean participant RT was 0.71 s for present imagery and 0.78 s for future imagery
 
 <!-- REAL_RESULTS_END -->
 
-### Simulated demonstration — not empirical findings
+### Simulated demonstration not empirical findings
 
 The example below uses eight artificial sessions generated by a fixed random seed to check the analysis pipeline. The generation model deliberately includes a future-condition preference, so the example cannot test the research hypothesis.
 
 ![Simulated paired delayed-choice percentages](results/demo/figures/main_effect.png)
 
-**Figure 1 (simulated).** Artificial participants chose delayed rewards on average in 61.1% of present-imagery trials and 67.7% of future-imagery trials. The figure illustrates how paired observations and means with SEM will be displayed; the 6.7 percentage-point difference is not evidence from people.
+Figure 1 (simulated). Artificial participants chose delayed rewards on average in 61.1% of present-imagery trials and 67.7% of future-imagery trials. The figure illustrates how paired observations and means with SEM will be displayed; the 6.7 percentage-point difference is not evidence from people.
 
 ![Simulated delayed-choice distribution](results/demo/figures/choice_distribution.png)
 
-**Figure 2 (simulated).** The distribution illustrates how participant-level preference can vary by condition. It displays delayed-choice percentages rather than treating individual trials as independent participants.
+Figure 2 (simulated). The distribution illustrates how participant-level preference can vary by condition. It displays delayed-choice percentages rather than treating individual trials as independent participants.
 
 ![Simulated response-time distribution](results/demo/figures/rt_distribution.png)
 
-**Figure 3 (simulated).** This secondary visualization displays reaction times for retained trials grouped by condition. It checks that the RT cleaning and plotting pipeline works, not that either condition changes real decision speed.
+Figure 3 (simulated). This secondary visualization displays reaction times for retained trials grouped by condition. It checks that the RT cleaning and plotting pipeline works, not that either condition changes real decision speed.
 
 ## 9. References
 
