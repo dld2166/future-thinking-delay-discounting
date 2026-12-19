@@ -1,0 +1,6 @@
+participant_id,session,exclusion,n_trials
+P001,1,practice,4
+P001,1,retained,48
+P002,1,missed_response,1
+P002,1,practice,4
+P002,1,retained,47

@@ -1,0 +1,53 @@
+participant_id,session,random_seed,data_source,trial,block,phase,condition,offer_id,immediate_amount,delayed_amount,delay_days,cue_text,immediate_side,requested_choice,response_key,choice,delayed_choice,rt_s,practice_correct,onset_s
+P002,1,1756887521,participant,1,0,practice,practice,P03,20.0,35.0,30,Practice: read both offers and follow the instruction.,left,immediate,left,immediate,0,2.527912,1,2.612733
+P002,1,1756887521,participant,2,0,practice,practice,P01,10.0,20.0,7,Practice: read both offers and follow the instruction.,left,immediate,left,immediate,0,1.236401,1,8.946881
+P002,1,1756887521,participant,3,0,practice,practice,P04,25.0,50.0,60,Practice: read both offers and follow the instruction.,right,delayed,left,delayed,1,1.226428,1,13.980359
+P002,1,1756887521,participant,4,0,practice,practice,P02,15.0,30.0,14,Practice: read both offers and follow the instruction.,right,delayed,left,delayed,1,1.065049,1,18.981943
+P002,1,1756887521,participant,5,1,experimental,future,D30_I20,20.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity in 30 days.,right,,left,delayed,1,1.107215,,30.429712
+P002,1,1756887521,participant,6,1,experimental,present,D07_I40,40.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity today.,left,,,miss,,,,34.864948
+P002,1,1756887521,participant,7,1,experimental,present,D30_I10,10.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.948483,,42.164488
+P002,1,1756887521,participant,8,1,experimental,future,D60_I45,45.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity in 60 days.,right,,left,delayed,1,0.536986,,46.431423
+P002,1,1756887521,participant,9,1,experimental,present,D07_I35,35.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,0.694158,,50.282316
+P002,1,1756887521,participant,10,1,experimental,future,D30_I35,35.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity in 30 days.,left,,right,delayed,1,0.544616,,54.247145
+P002,1,1756887521,participant,11,1,experimental,future,D07_I35,35.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity in 7 days.,right,,left,delayed,1,0.694893,,58.064926
+P002,1,1756887521,participant,12,1,experimental,present,D60_I40,40.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,0.598538,,62.048878
+P002,1,1756887521,participant,13,1,experimental,present,D60_I20,20.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.514487,,65.931443
+P002,1,1756887521,participant,14,1,experimental,present,D07_I10,10.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,0.758817,,69.730853
+P002,1,1756887521,participant,15,1,experimental,present,D60_I30,30.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.400163,,73.764708
+P002,1,1756887521,participant,16,1,experimental,present,D14_I20,20.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.60945,,77.449569
+P002,1,1756887521,participant,17,1,experimental,future,D30_I10,10.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity in 30 days.,left,,right,delayed,1,0.498927,,81.332307
+P002,1,1756887521,participant,18,1,experimental,present,D30_I20,20.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,0.794619,,85.099059
+P002,1,1756887521,participant,19,1,experimental,present,D30_I35,35.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.412785,,89.165872
+P002,1,1756887521,participant,20,1,experimental,future,D07_I40,40.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity in 7 days.,right,,left,delayed,1,0.445366,,92.865509
+P002,1,1756887521,participant,21,1,experimental,future,D30_I30,30.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity in 30 days.,right,,left,delayed,1,0.741012,,96.599409
+P002,1,1756887521,participant,22,1,experimental,present,D07_I30,30.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,1.204452,,100.615427
+P002,1,1756887521,participant,23,1,experimental,present,D14_I40,40.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.68641,,105.09955
+P002,1,1756887521,participant,24,1,experimental,future,D60_I10,10.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity in 60 days.,right,,left,delayed,1,0.523951,,109.065113
+P002,1,1756887521,participant,25,1,experimental,present,D30_I45,45.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity today.,right,,left,delayed,1,0.801195,,112.866277
+P002,1,1756887521,participant,26,1,experimental,present,D14_I35,35.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.639434,,116.950064
+P002,1,1756887521,participant,27,1,experimental,present,D60_I10,10.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,0.393885,,120.866372
+P002,1,1756887521,participant,28,1,experimental,present,D30_I40,40.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,0.456429,,124.53302
+P002,1,1756887521,participant,29,1,experimental,future,D07_I30,30.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity in 7 days.,right,,left,delayed,1,0.363683,,128.2827
+P002,1,1756887521,participant,30,1,experimental,present,D30_I30,30.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity today.,left,,right,delayed,1,0.403329,,131.933163
+P002,1,1756887521,participant,31,1,experimental,future,D07_I45,45.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity in 7 days.,right,,left,delayed,1,0.505949,,135.632895
+P002,1,1756887521,participant,32,1,experimental,future,D07_I20,20.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity in 7 days.,right,,left,delayed,1,0.436675,,139.417315
+P002,1,1756887521,participant,33,1,experimental,future,D60_I30,30.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity in 60 days.,left,,right,delayed,1,0.419549,,143.132737
+P002,1,1756887521,participant,34,1,experimental,present,D14_I30,30.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,1.198373,,146.833323
+P002,1,1756887521,participant,35,1,experimental,present,D60_I45,45.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,0.415088,,151.316938
+P002,1,1756887521,participant,36,1,experimental,future,D14_I40,40.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity in 14 days.,left,,right,delayed,1,0.655657,,155.016645
+P002,1,1756887521,participant,37,1,experimental,future,D14_I30,30.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity in 14 days.,left,,right,delayed,1,0.522021,,158.950357
+P002,1,1756887521,participant,38,1,experimental,future,D14_I10,10.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity in 14 days.,left,,right,delayed,1,0.621939,,162.751404
+P002,1,1756887521,participant,39,1,experimental,future,D14_I45,45.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity in 14 days.,left,,right,delayed,1,0.685142,,166.651049
+P002,1,1756887521,participant,40,1,experimental,future,D14_I20,20.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity in 14 days.,left,,right,delayed,1,0.742393,,170.617122
+P002,1,1756887521,participant,41,1,experimental,present,D07_I20,20.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,0.38517,,174.616238
+P002,1,1756887521,participant,42,1,experimental,present,D14_I10,10.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.592744,,178.283762
+P002,1,1756887521,participant,43,1,experimental,present,D07_I45,45.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity today.,left,,left,immediate,0,0.549115,,182.150435
+P002,1,1756887521,participant,44,1,experimental,future,D60_I40,40.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity in 60 days.,right,,left,delayed,1,0.495183,,185.983588
+P002,1,1756887521,participant,45,1,experimental,future,D14_I35,35.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity in 14 days.,left,,right,delayed,1,0.598901,,189.732646
+P002,1,1756887521,participant,46,1,experimental,future,D30_I45,45.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity in 30 days.,left,,right,delayed,1,0.618597,,193.599593
+P002,1,1756887521,participant,47,1,experimental,future,D07_I10,10.0,50.0,7,Imagine yourself enjoying a pleasant everyday activity in 7 days.,right,,left,delayed,1,0.718919,,197.518377
+P002,1,1756887521,participant,48,1,experimental,future,D60_I20,20.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity in 60 days.,left,,right,delayed,1,0.551113,,201.500205
+P002,1,1756887521,participant,49,1,experimental,future,D30_I40,40.0,50.0,30,Imagine yourself enjoying a pleasant everyday activity in 30 days.,right,,left,delayed,1,0.425063,,205.334287
+P002,1,1756887521,participant,50,1,experimental,present,D60_I35,35.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.594574,,209.034661
+P002,1,1756887521,participant,51,1,experimental,present,D14_I45,45.0,50.0,14,Imagine yourself enjoying a pleasant everyday activity today.,right,,right,immediate,0,0.666527,,212.901916
+P002,1,1756887521,participant,52,1,experimental,future,D60_I35,35.0,50.0,60,Imagine yourself enjoying a pleasant everyday activity in 60 days.,left,,right,delayed,1,0.594494,,216.851197
